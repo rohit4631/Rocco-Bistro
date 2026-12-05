@@ -98,7 +98,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Pizza",
     description:
       "Classic stone-baked Neapolitan-style crust layered with San Marzano tomato sauce, fresh mozzarella, fragrant basil leaves, and extra-virgin olive oil.",
-    price: null,
+    price: 440,
     dietary: "veg",
     image: "/images/dish-margherita.jpg",
     available: true,
@@ -115,7 +115,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Pizza",
     description:
       "The Rocco signature fusion: crisp hand-stretched dough topped with smoky kadhai-spiced cottage cheese, charred bell peppers, red onions, and melted mozzarella.",
-    price: null,
+    price: 520,
     dietary: "veg",
     image: "/images/dish-kadhai-paneer-pizza.jpg",
     available: true,
@@ -133,7 +133,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Chinese & Oriental",
     description:
       "Wok-seared tender chicken tossed with roasted cashews, crisp bell peppers, scallions, and dried red chilies in a glossy sweet-savory Sichuan glaze.",
-    price: null,
+    price: 450,
     dietary: "non-veg",
     image: "/images/dish-kung-pao.jpg",
     available: true,
@@ -150,7 +150,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Chinese & Oriental",
     description:
       "Golden-fried cottage cheese cubes wok-tossed with garlic, spring onions, crushed black pepper, and house chili-soy reduction.",
-    price: null,
+    price: 360,
     dietary: "veg",
     image: "/images/dish-kung-pao.jpg",
     available: true,
@@ -168,7 +168,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Tandoori Specialities",
     description:
       "Succulent bone-in chicken marinated overnight in hung curd, Kashmiri red chili, and aromatic garam masala, roasted to smoky perfection in the charcoal tandoor.",
-    price: null,
+    price: 490,
     dietary: "non-veg",
     image: "/images/dish-tandoori-murg.jpg",
     available: true,
@@ -185,7 +185,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Tandoori Specialities",
     description:
       "Charcoal-kissed cottage cheese skewers marinated in spiced yogurt, ajwain, and roasted cumin, served with mint-coriander chutney.",
-    price: null,
+    price: 380,
     dietary: "veg",
     image: "/images/dish-tandoori-murg.jpg",
     available: true,
@@ -203,7 +203,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Indian Main Course",
     description:
       "Slow-braised Punjabi chickpeas simmered in dark roasted pindi masala, anardana, and ginger juliennes — rich, earthy, and deeply comforting.",
-    price: null,
+    price: 340,
     dietary: "veg",
     image: "/images/dish-amritsari-choley.jpg",
     available: true,
@@ -220,7 +220,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Indian Main Course",
     description:
       "Black urad lentils simmered overnight over gentle embers with vine-ripened tomato puree, white butter, and fresh cream.",
-    price: null,
+    price: 390,
     dietary: "veg",
     image: "/images/dish-amritsari-choley.jpg",
     available: true,
@@ -238,7 +238,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Fish & Seafood",
     description:
       "Crisp golden-battered river fish fillet paired with thick-cut seasoned fries, house herb tartar sauce, and charred lemon.",
-    price: null,
+    price: 480,
     dietary: "non-veg",
     image: "/images/dish-fish-chips.jpg",
     available: true,
@@ -256,7 +256,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Starters",
     description:
       "Toasted sourdough rounds brushed with roasted garlic oil, vine tomatoes, fresh basil, and aged parmesan shavings.",
-    price: null,
+    price: 310,
     dietary: "veg",
     image: "/images/dish-margherita.jpg",
     available: true,
@@ -273,7 +273,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Starters",
     description:
       "Tender morsels glazed in garlic butter and cracked pepper, served with cool herb aioli.",
-    price: null,
+    price: 380,
     dietary: "non-veg",
     image: "/images/dish-tandoori-murg.jpg",
     available: true,
@@ -291,7 +291,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Soups",
     description:
       "Slow-roasted vine tomatoes blended with sweet basil, cream swirl, and crisp herb croutons.",
-    price: null,
+    price: 220,
     dietary: "veg",
     image: "/images/dish-soup.jpg",
     available: true,
@@ -308,7 +308,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Soups",
     description:
       "Aromatic vegetable and mushroom broth balanced with dark soy, white pepper, and crisp noodles.",
-    price: null,
+    price: 240,
     dietary: "veg",
     image: "/images/dish-soup.jpg",
     available: true,
@@ -326,7 +326,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Salads",
     description:
       "Crisp romaine hearts, shaved parmesan, garlic herb croutons, and house-whisked Caesar dressing.",
-    price: null,
+    price: 290,
     dietary: "veg",
     image: "/images/dish-salad.jpg",
     available: true,
@@ -344,7 +344,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Pasta",
     description:
       "Al dente penne folded into a velvety garlic-parmesan cream reduction with sautéed mushrooms, herbs, and cracked black pepper.",
-    price: null,
+    price: 440,
     dietary: "veg",
     image: "/images/dish-pasta.jpg",
     available: true,
@@ -361,7 +361,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Pasta",
     description:
       "Slow-simmered San Marzano tomato sauce infused with crushed red chilies, roasted garlic, and fresh Italian basil.",
-    price: null,
+    price: 410,
     dietary: "veg",
     image: "/images/dish-pasta.jpg",
     available: true,
@@ -379,7 +379,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Sizzlers",
     description:
       "Smoky cast-iron platter loaded with grilled cottage cheese or herb-marinated chicken, buttered market vegetables, herbed rice, fries, and pepper jus.",
-    price: null,
+    price: 560,
     dietary: "non-veg",
     image: "/images/dish-sizzler.jpg",
     available: true,
@@ -397,7 +397,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Desserts",
     description:
       "Molten Belgian-style dark chocolate cake served warm with vanilla bean gelato and berry coulis.",
-    price: null,
+    price: 280,
     dietary: "veg",
     image: "/images/dish-dessert.jpg",
     available: true,
@@ -415,7 +415,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Non-alcoholic Beverages",
     description:
       "Handcrafted zero-proof refresher with muddled cucumber, rosemary, fresh lime, and sparkling tonic over crystal ice.",
-    price: null,
+    price: 210,
     dietary: "veg",
     image: "/images/dish-mocktail.jpg",
     available: true,
@@ -432,7 +432,7 @@ export const INITIAL_MENU_ITEMS: MenuItem[] = [
     categoryName: "Non-alcoholic Beverages",
     description:
       "Vibrant berry reduction shaken with fresh citrus, mint leaves, and chilled sparkling water.",
-    price: null,
+    price: 190,
     dietary: "veg",
     image: "/images/dish-mocktail.jpg",
     available: true,
