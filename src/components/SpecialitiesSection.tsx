@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Plus, Sparkles } from "lucide-react";
 import type { MenuItem } from "@/lib/types";
 import { DietaryBadge, formatInrPrice } from "@/components/MenuSection";
+import { DishImage } from "@/components/DishImage";
 
 interface SpecialitiesSectionProps {
   items: MenuItem[];
@@ -61,10 +62,9 @@ export function SpecialitiesSection({
               className="group relative flex flex-col rounded-2xl border border-[#D4AF37]/20 bg-[#0E1115] overflow-hidden transition-all duration-300 hover:border-[#D4AF37]/60"
             >
               <div className="relative h-60 w-full overflow-hidden">
-                <img
+                <DishImage
                   src={dish.image}
                   alt={dish.name}
-                  loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0E1115] via-transparent to-black/25" />

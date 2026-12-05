@@ -28,6 +28,7 @@ import type {
   ReservationEnquiry,
 } from "@/lib/types";
 import { formatInrPrice } from "@/components/MenuSection";
+import { DishImage } from "@/components/DishImage";
 
 interface AdminDashboardClientProps {
   initialAuthenticated: boolean;
@@ -487,7 +488,7 @@ export function AdminDashboardClient({
                   className="flex flex-col rounded-2xl border border-white/10 bg-[#101317] overflow-hidden"
                 >
                   <div className="flex gap-3 p-4">
-                    <img
+                    <DishImage
                       src={item.image}
                       alt={item.name}
                       className="h-20 w-20 rounded-xl object-cover shrink-0"

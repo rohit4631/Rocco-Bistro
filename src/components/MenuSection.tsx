@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { Search, Plus, Minus, Sparkles, Star, Utensils } from "lucide-react";
 import type { CartItem, MenuCategory, MenuItem } from "@/lib/types";
+import { DishImage } from "@/components/DishImage";
 
 interface MenuSectionProps {
   categories: MenuCategory[];
@@ -201,10 +202,9 @@ export function MenuSection({
                   }`}
                 >
                   <div className="relative h-52 w-full overflow-hidden bg-[#0B0D10]">
-                    <img
+                    <DishImage
                       src={item.image}
                       alt={item.name}
-                      loading="lazy"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#101317] via-transparent to-black/30" />

@@ -14,6 +14,7 @@ import {
 import { RESTAURANT_INFO } from "@/lib/restaurant-info";
 import type { CartItem } from "@/lib/types";
 import { formatInrPrice } from "@/components/MenuSection";
+import { DishImage } from "@/components/DishImage";
 
 interface CartDrawerProps {
   open: boolean;
@@ -191,7 +192,7 @@ export function CartDrawer({
                         className="flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-[#101317] p-3.5"
                       >
                         <div className="flex items-center gap-3 min-w-0">
-                          <img
+                          <DishImage
                             src={menuItem.image}
                             alt={menuItem.name}
                             className="h-12 w-12 rounded-lg object-cover shrink-0"

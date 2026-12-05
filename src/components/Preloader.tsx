@@ -7,7 +7,7 @@ export function Preloader() {
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
-    const timer = setTimeout(() => setVisible(false), 950);
+    const timer = setTimeout(() => setVisible(false), 300);
     return () => clearTimeout(timer);
   }, []);
 

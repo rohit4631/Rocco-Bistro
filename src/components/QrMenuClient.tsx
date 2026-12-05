@@ -16,6 +16,7 @@ import {
 import { RESTAURANT_INFO } from "@/lib/restaurant-info";
 import type { CartItem, MenuCategory, MenuItem } from "@/lib/types";
 import { DietaryBadge, formatInrPrice } from "@/components/MenuSection";
+import { DishImage } from "@/components/DishImage";
 
 interface QrMenuClientProps {
   categories: MenuCategory[];
@@ -235,10 +236,9 @@ export function QrMenuClient({
                 item.available ? "border-white/10" : "border-white/5 opacity-60"
               }`}
             >
-              <img
+              <DishImage
                 src={item.image}
                 alt={item.name}
-                loading="lazy"
                 className="h-24 w-24 shrink-0 rounded-xl object-cover"
               />
               <div className="flex flex-1 flex-col justify-between min-w-0">
